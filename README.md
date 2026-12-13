@@ -25,17 +25,14 @@ It simply detects multiple faces using camerax preview.
 
 ## - Contributing
 
-Please fork this repository and contribute back using
-[pull requests](https://github.com/happysingh23828/CameraX-FaceDetection-MlKit/pulls).
 
 Any contributions, large or small, major features, bug fixes, are welcomed and appreciated
 but will be thoroughly reviewed .
 
 ### - Contact - Let's become friend
-- [Blog](http://happysingh.dev/)
-- [Youtube](https://www.youtube.com/channel/UCILhpbLSFkGzsiCYAeR30DA)
-- [Github](https://github.com/happysingh23828)
-- [Linkedin](https://www.linkedin.com/in/happpysingh23828/)
+- [Blog]([http://happysingh.dev/](https://medium.com/@mirfanarshad))
+- [Github](https://github.com/m_irfan_arshad)
+- [Linkedin](https://www.linkedin.com/in/muhammad-irfan-arshad-a8427a71/)
 
 ## - License
 
